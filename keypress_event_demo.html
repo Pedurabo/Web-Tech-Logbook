@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>onkeypress Event Demo (JavaScript Event Handling)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f8f9fa;
+            margin: 0;
+            padding: 0 0 40px 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 32px 40px 40px 40px;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+        input[type="text"] {
+            padding: 8px;
+            font-size: 1.1rem;
+            border-radius: 4px;
+            border: 1px solid #bdbdbd;
+            width: 250px;
+        }
+        #output {
+            margin-top: 18px;
+            font-size: 1.1rem;
+            color: #388e3c;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>onkeypress Event Demo</h1>
+    <h2>Event Handling in JavaScript</h2>
+    <p><strong>Event handling</strong> is the process of responding to user actions (events) such as key presses, mouse clicks, etc.</p>
+    <h2>onkeypress Event Syntax</h2>
+    <pre>&lt;input type="text" onkeypress="myFunction(event)"&gt;
+
+// JavaScript
+function myFunction(event) {
+    // event handling code
+}</pre>
+    <h2>Live Example</h2>
+    <label for="inputBox">Type something:</label><br>
+    <input type="text" id="inputBox" onkeypress="showKey(event)">
+    <div id="output"></div>
+</div>
+<script>
+function showKey(event) {
+    var key = event.key;
+    document.getElementById('output').textContent = 'Last key pressed: ' + key;
+}
+</script>
+</body>
+</html> 

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Department - XYZ College</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header and Navigation */
+        header {
+            background: linear-gradient(135deg, #1976d2, #1565c0);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .department-title {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .college-name {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+            padding: 1rem 0;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            background-color: #e3f2fd;
+            color: #1976d2;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            padding: 3rem;
+            border-radius: 10px;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            color: #1976d2;
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: #555;
+        }
+
+        /* Table Layout */
+        .courses-section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: #1976d2;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid #1976d2;
+            padding-bottom: 0.5rem;
+        }
+
+        .courses-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .courses-table th,
+        .courses-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .courses-table th {
+            background: #1976d2;
+            color: white;
+            font-weight: 600;
+        }
+
+        .courses-table tr:hover {
+            background-color: #f8f9fa;
+        }
+
+        .course-code {
+            font-weight: bold;
+            color: #1976d2;
+        }
+
+        /* Faculty Section */
+        .faculty-section {
+            margin-bottom: 3rem;
+        }
+
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .faculty-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-left: 4px solid #1976d2;
+        }
+
+        .faculty-name {
+            font-size: 1.3rem;
+            color: #1976d2;
+            margin-bottom: 0.5rem;
+        }
+
+        .faculty-designation {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 3rem 0 1rem 0;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: #3498db;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #bdc3c7;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            color: #3498db;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #34495e;
+            color: #bdc3c7;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .courses-table {
+                font-size: 0.9rem;
+            }
+
+            .courses-table th,
+            .courses-table td {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 class="department-title">Computer Science Department</h1>
+            <p class="college-name">XYZ College of Engineering & Technology</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-section" id="home">
+            <h2 class="hero-title">Welcome to Computer Science</h2>
+            <p class="hero-subtitle">Empowering students with cutting-edge technology education and research opportunities</p>
+        </section>
+
+        <section class="courses-section" id="courses">
+            <h2 class="section-title">Course Curriculum</h2>
+            <table class="courses-table">
+                <thead>
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Course Name</th>
+                        <th>Credits</th>
+                        <th>Semester</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="course-code">CS101</td>
+                        <td>Introduction to Programming</td>
+                        <td>4</td>
+                        <td>1st</td>
+                    </tr>
+                    <tr>
+                        <td class="course-code">CS201</td>
+                        <td>Data Structures & Algorithms</td>
+                        <td>4</td>
+                        <td>3rd</td>
+                    </tr>
+                    <tr>
+                        <td class="course-code">CS301</td>
+                        <td>Database Management Systems</td>
+                        <td>3</td>
+                        <td>5th</td>
+                    </tr>
+                    <tr>
+                        <td class="course-code">CS401</td>
+                        <td>Web Technologies</td>
+                        <td>3</td>
+                        <td>7th</td>
+                    </tr>
+                    <tr>
+                        <td class="course-code">CS501</td>
+                        <td>Software Engineering</td>
+                        <td>4</td>
+                        <td>8th</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="faculty-section" id="faculty">
+            <h2 class="section-title">Faculty Members</h2>
+            <div class="faculty-grid">
+                <div class="faculty-card">
+                    <h3 class="faculty-name">Dr. Sarah Johnson</h3>
+                    <p class="faculty-designation">Head of Department</p>
+                    <p>Specialization: Artificial Intelligence & Machine Learning</p>
+                </div>
+                <div class="faculty-card">
+                    <h3 class="faculty-name">Prof. Michael Chen</h3>
+                    <p class="faculty-designation">Associate Professor</p>
+                    <p>Specialization: Data Science & Analytics</p>
+                </div>
+                <div class="faculty-card">
+                    <h3 class="faculty-name">Dr. Emily Rodriguez</h3>
+                    <p class="faculty-designation">Assistant Professor</p>
+                    <p>Specialization: Web Development & Cloud Computing</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <ul>
+                        <li>Email: csdept@xyzcollege.edu</li>
+                        <li>Phone: +1 (555) 123-4567</li>
+                        <li>Address: 123 College Street, City, State 12345</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#courses">Course Catalog</a></li>
+                        <li><a href="#faculty">Faculty Directory</a></li>
+                        <li><a href="#research">Research Areas</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#library">Library</a></li>
+                        <li><a href="#labs">Computer Labs</a></li>
+                        <li><a href="#careers">Career Services</a></li>
+                        <li><a href="#alumni">Alumni Network</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Computer Science Department, XYZ College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html> 

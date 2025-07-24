@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Formatting Tags Demo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f8f9fa;
+            margin: 0;
+            padding: 0 0 40px 0;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 32px 40px 40px 40px;
+        }
+        ul, table {
+            margin-bottom: 24px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            background: #fafbfc;
+        }
+        th, td {
+            border: 1px solid #d1d5db;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        th {
+            background: #e3e7eb;
+        }
+        .demo-box {
+            margin: 24px 0;
+            padding: 18px;
+            background: #f1f8e9;
+            border: 1px solid #b2dfdb;
+            border-radius: 6px;
+        }
+        .btn {
+            display: inline-block;
+            margin: 0 8px 8px 0;
+            padding: 8px 18px;
+            background: #1976d2;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background: #1565c0;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>HTML Formatting Tags Demo</h1>
+    <h2>What are HTML Tags?</h2>
+    <p>HTML tags are special keywords surrounded by angle brackets <code>&lt; &gt;</code> that define how web content is structured and displayed. Most tags come in pairs: an opening tag and a closing tag.</p>
+
+    <h2>Types of Tags</h2>
+    <ul>
+        <li><strong>Paired Tags:</strong> Have both opening and closing tags. Example: <code>&lt;b&gt;Bold&lt;/b&gt;</code></li>
+        <li><strong>Unpaired (Self-closing) Tags:</strong> Do not have a closing tag. Example: <code>&lt;br /&gt;</code></li>
+    </ul>
+
+    <h2>Examples of Formatting Tags</h2>
+    <ul>
+        <li><b>&lt;b&gt;Bold&lt;/b&gt;</b>: <b>This text is bold</b></li>
+        <li><strong>&lt;strong&gt;Strong&lt;/strong&gt;</strong>: <strong>This text is strong</strong></li>
+        <li><i>&lt;i&gt;Italic&lt;/i&gt;</i>: <i>This text is italic</i></li>
+        <li><em>&lt;em&gt;Emphasis&lt;/em&gt;</em>: <em>This text is emphasized</em></li>
+        <li><u>&lt;u&gt;Underline&lt;/u&gt;</u>: <u>This text is underlined</u></li>
+        <li><mark>&lt;mark&gt;Mark&lt;/mark&gt;</mark>: <mark>This text is highlighted</mark></li>
+        <li><small>&lt;small&gt;Small&lt;/small&gt;</small>: <small>This text is small</small></li>
+        <li><del>&lt;del&gt;Deleted&lt;/del&gt;</del>: <del>This text is deleted</del></li>
+        <li><ins>&lt;ins&gt;Inserted&lt;/ins&gt;</ins>: <ins>This text is inserted</ins></li>
+        <li><sub>&lt;sub&gt;Subscript&lt;/sub&gt;</sub>: H<sub>2</sub>O</li>
+        <li><sup>&lt;sup&gt;Superscript&lt;/sup&gt;</sup>: x<sup>2</sup></li>
+        <li>&lt;br&gt;: Line break<br>This is a new line after &lt;br&gt; tag.</li>
+    </ul>
+
+    <h2>Summary Table</h2>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Tag</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td>&lt;b&gt;</td>
+            <td>Bold text</td>
+            <td><b>Bold</b></td>
+        </tr>
+        <tr>
+            <td>&lt;i&gt;</td>
+            <td>Italic text</td>
+            <td><i>Italic</i></td>
+        </tr>
+        <tr>
+            <td>&lt;u&gt;</td>
+            <td>Underline text</td>
+            <td><u>Underline</u></td>
+        </tr>
+        <tr>
+            <td>&lt;mark&gt;</td>
+            <td>Highlighted text</td>
+            <td><mark>Mark</mark></td>
+        </tr>
+        <tr>
+            <td>&lt;small&gt;</td>
+            <td>Smaller text</td>
+            <td><small>Small</small></td>
+        </tr>
+        <tr>
+            <td>&lt;del&gt;</td>
+            <td>Deleted text</td>
+            <td><del>Deleted</del></td>
+        </tr>
+        <tr>
+            <td>&lt;ins&gt;</td>
+            <td>Inserted text</td>
+            <td><ins>Inserted</ins></td>
+        </tr>
+        <tr>
+            <td>&lt;sub&gt;</td>
+            <td>Subscript</td>
+            <td>H<sub>2</sub>O</td>
+        </tr>
+        <tr>
+            <td>&lt;sup&gt;</td>
+            <td>Superscript</td>
+            <td>x<sup>2</sup></td>
+        </tr>
+        <tr>
+            <td>&lt;br&gt;</td>
+            <td>Line break (self-closing)</td>
+            <td>Line1<br>Line2</td>
+        </tr>
+    </table>
+
+    <h2>JavaScript Demo: Toggle Formatting</h2>
+    <div class="demo-box">
+        <span id="sampleText">This is a sample text.</span><br><br>
+        <button class="btn" onclick="toggleBold()">Bold</button>
+        <button class="btn" onclick="toggleItalic()">Italic</button>
+        <button class="btn" onclick="toggleUnderline()">Underline</button>
+    </div>
+    <script>
+        function toggleBold() {
+            const el = document.getElementById('sampleText');
+            el.style.fontWeight = (el.style.fontWeight === 'bold') ? 'normal' : 'bold';
+        }
+        function toggleItalic() {
+            const el = document.getElementById('sampleText');
+            el.style.fontStyle = (el.style.fontStyle === 'italic') ? 'normal' : 'italic';
+        }
+        function toggleUnderline() {
+            const el = document.getElementById('sampleText');
+            el.style.textDecoration = (el.style.textDecoration === 'underline') ? 'none' : 'underline';
+        }
+    </script>
+</div>
+</body>
+</html> 

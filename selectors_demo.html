@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors Demo (ID and Class)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f8f9fa;
+            margin: 0;
+            padding: 0 0 40px 0;
+        }
+        .container {
+            max-width: 700px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 32px 40px 40px 40px;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+        .highlight {
+            background: #e3f2fd;
+            border-left: 5px solid #1976d2;
+            padding: 10px 16px;
+            border-radius: 4px;
+            margin-bottom: 18px;
+        }
+        #special {
+            background: #fffde7;
+            border-left: 5px solid #ffd600;
+            padding: 10px 16px;
+            border-radius: 4px;
+            margin-bottom: 18px;
+            color: #b71c1c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>CSS Selectors Demo: ID and Class</h1>
+    <h2>What are CSS Selectors?</h2>
+    <p>Selectors are patterns used to select and style HTML elements. The most common types are <strong>ID selectors</strong> and <strong>class selectors</strong>.</p>
+
+    <h2>ID Selector</h2>
+    <p>Targets a single unique element using the <code>id</code> attribute. Syntax: <code>#idname</code></p>
+    <pre>/* CSS */
+#special {
+    color: #b71c1c;
+    background: #fffde7;
+    border-left: 5px solid #ffd600;
+}</pre>
+    <div id="special">This div uses an <strong>ID selector</strong> (id="special").</div>
+
+    <h2>Class Selector</h2>
+    <p>Targets one or more elements using the <code>class</code> attribute. Syntax: <code>.classname</code></p>
+    <pre>/* CSS */
+.highlight {
+    background: #e3f2fd;
+    border-left: 5px solid #1976d2;
+}</pre>
+    <div class="highlight">This div uses a <strong>class selector</strong> (class="highlight").</div>
+    <div class="highlight">Another element using the same <strong>class selector</strong>.</div>
+</div>
+</body>
+</html> 
